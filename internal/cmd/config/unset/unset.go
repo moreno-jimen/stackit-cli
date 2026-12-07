@@ -205,6 +205,10 @@ func NewCmd(params *types.CmdParams) *cobra.Command {
 				viper.Set(config.EdgeCustomEndpointKey, "")
 			}
 
+			if model.EdgeCustomEndpoint {
+				viper.Set(config.IdentityCustomEndpointKey, "")
+			}
+
 			if model.LoadBalancerCustomEndpoint {
 				viper.Set(config.LoadBalancerCustomEndpointKey, "")
 			}
